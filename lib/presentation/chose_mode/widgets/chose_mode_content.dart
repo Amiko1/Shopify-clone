@@ -2,16 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:musicapp/common/widgets/button/basic_app_button.dart';
 import 'package:musicapp/core/configs/assets/app_vectors.dart';
-import 'package:musicapp/presentation/chose_mode/widgets/mode_button.dart';
+import 'package:musicapp/presentation/chose_mode/widgets/chose_mode_opions.dart';
 
-class ModeOptions extends StatefulWidget {
-  const ModeOptions({super.key});
+class ChoseModeContent extends StatefulWidget {
+  const ChoseModeContent({super.key});
 
   @override
-  State<ModeOptions> createState() => _ModeOptionsState();
+  State<ChoseModeContent> createState() => _ChoseModeContentState();
 }
 
-class _ModeOptionsState extends State<ModeOptions> {
+class _ChoseModeContentState extends State<ChoseModeContent> {
   int selectedIndex = 0; // or use ThemeMode enum if preferred
 
   @override
@@ -37,7 +37,7 @@ class _ModeOptionsState extends State<ModeOptions> {
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              ModeButton(
+              ChoseModeOpions(
                 assetIcon: AppVectors.moon,
                 title: 'Dark Mode',
                 selected: selectedIndex == 0,
@@ -48,7 +48,7 @@ class _ModeOptionsState extends State<ModeOptions> {
                 },
               ),
               const SizedBox(width: 50),
-              ModeButton(
+              ChoseModeOpions(
                 assetIcon: AppVectors.sun,
                 title: 'Light Mode',
                 selected: selectedIndex == 1,
