@@ -14,7 +14,6 @@ class _ChooseModePageState extends State<ChooseModePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.lightBackground,
       body: Stack(
         children: [
           ChooseModeBackground(),
