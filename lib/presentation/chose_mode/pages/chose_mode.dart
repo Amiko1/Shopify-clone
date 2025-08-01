@@ -1,5 +1,3 @@
-import 'dart:developer';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -7,7 +5,7 @@ import 'package:musicapp/common/widgets/button/basic_app_button.dart';
 import 'package:musicapp/core/configs/assets/app_images.dart';
 import 'package:musicapp/core/configs/assets/app_vectors.dart';
 import 'package:musicapp/core/configs/theme/app_colors.dart';
-import 'package:musicapp/presentation/chose_mode/pages/block/theme_cubit.dart';
+import 'package:musicapp/core/bloc/theme/theme_cubit.dart';
 
 class ChooseModePage extends StatelessWidget {
   const ChooseModePage({super.key});
