@@ -4,6 +4,7 @@ import 'package:musicapp/common/widgets/button/basic_app_button.dart';
 import 'package:musicapp/core/configs/assets/app_images.dart';
 import 'package:musicapp/core/configs/assets/app_vectors.dart';
 import 'package:musicapp/core/configs/theme/app_colors.dart';
+import 'package:musicapp/presentation/chose_mode/pages/chose_mode.dart';
 
 class GetStartedPage extends StatelessWidget {
   const GetStartedPage({super.key});
@@ -47,7 +48,17 @@ class GetStartedPage extends StatelessWidget {
                   ),
                 ),
                 SizedBox(height: 20),
-                BasicAppButton(onPressed: () {}, title: 'Get Started'),
+                BasicAppButton(
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (BuildContext context) => ChooseModePage(),
+                      ),
+                    );
+                  },
+                  title: 'Get Started',
+                ),
               ],
             ),
           ),
