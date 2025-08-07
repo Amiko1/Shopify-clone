@@ -1,8 +1,10 @@
 class AppVectors {
-  static const basePath = 'assets/vectors/';
-  static const format = ".svg";
+  static const _basePath = 'assets/vectors/';
+  static const _format = ".svg";
 
-  static const logo = '${basePath}spotify_logo$format';
-  static const sun = '${basePath}sun$format';
-  static const moon = '${basePath}moon$format';
+  static const logo = '${_basePath}spotify_logo$_format';
+  static const sun = '${_basePath}sun$_format';
+  static const moon = '${_basePath}moon$_format';
+  static const topPattern = '${_basePath}top_pattern$_format';
+  static const bottompattern = '${_basePath}bottom_pattern$_format';
 }
