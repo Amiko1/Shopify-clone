@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:musicapp/common/widgets/button/basic_app_button.dart';
 import 'package:musicapp/core/configs/assets/app_vectors.dart';
-import 'package:musicapp/presentation/chose_mode/widgets/chose_mode_opions.dart';
+import 'package:musicapp/presentation/intro/widgets/chose_mode_opions.dart';
 
 class ChoseModeContent extends StatefulWidget {
   const ChoseModeContent({super.key});

@@ -3,7 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:musicapp/common/widgets/button/basic_app_button.dart';
 import 'package:musicapp/core/configs/assets/app_vectors.dart';
 import 'package:musicapp/core/configs/theme/app_colors.dart';
-import 'package:musicapp/presentation/chose_mode/pages/choose_mode.dart';
+import 'package:musicapp/presentation/intro/pages/choose_mode.dart';
 
 class GetStartedContent extends StatelessWidget {
   const GetStartedContent({super.key});

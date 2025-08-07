@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:musicapp/presentation/chose_mode/widgets/choose_mode_background.dart';
-import 'package:musicapp/presentation/chose_mode/widgets/chose_mode_content.dart';
+import 'package:musicapp/presentation/intro/widgets/choose_mode_background.dart';
+import 'package:musicapp/presentation/intro/widgets/chose_mode_content.dart';
 
 class ChooseModePage extends StatefulWidget {
   const ChooseModePage({super.key});
