@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:musicapp/common/widgets/button/basic_app_button.dart';
+import 'package:musicapp/core/bloc/theme/theme_cubit.dart';
 import 'package:musicapp/core/configs/assets/app_vectors.dart';
-import 'package:musicapp/presentation/intro/widgets/chose_mode_opions.dart';
+import 'package:musicapp/presentation/auth/pages/signup_or_signin.dart';
+import 'package:musicapp/presentation/intro/widgets/chose_mode_options.dart';
 
 class ChoseModeContent extends StatefulWidget {
   const ChoseModeContent({super.key});
@@ -37,22 +40,26 @@ class _ChoseModeContentState extends State<ChoseModeContent> {
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              ChoseModeOpions(
+              ChoseModeOptions(
                 assetIcon: AppVectors.moon,
                 title: 'Dark Mode',
                 selected: selectedIndex == 0,
                 onTap: () {
+                  context.read<ThemeCubit>().updateTheme(ThemeMode.dark);
+
                   setState(() {
                     selectedIndex = 0;
                   });
                 },
               ),
               const SizedBox(width: 50),
-              ChoseModeOpions(
+              ChoseModeOptions(
                 assetIcon: AppVectors.sun,
                 title: 'Light Mode',
                 selected: selectedIndex == 1,
                 onTap: () {
+                  context.read<ThemeCubit>().updateTheme(ThemeMode.light);
+
                   setState(() {
                     selectedIndex = 1;
                   });
@@ -63,12 +70,12 @@ class _ChoseModeContentState extends State<ChoseModeContent> {
           const SizedBox(height: 50),
           BasicAppButton(
             onPressed: () {
-              //   Navigator.push(
-              //     context,
-              //     MaterialPageRoute(
-              //       builder: (BuildContext context) => const SignupOrSigninPage()
-              //     )
-              //  );
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (BuildContext context) => const SignupOrSignin(),
+                ),
+              );
             },
             title: 'Continue',
           ),

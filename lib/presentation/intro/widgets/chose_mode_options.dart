@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:musicapp/core/configs/theme/app_colors.dart';
 
-class ChoseModeOpions extends StatelessWidget {
+class ChoseModeOptions extends StatelessWidget {
   final String assetIcon;
   final String title;
   final VoidCallback onTap;
   final bool selected;
 
-  const ChoseModeOpions({
+  const ChoseModeOptions({
     required this.assetIcon,
     required this.title,
     required this.onTap,
