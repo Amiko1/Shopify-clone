@@ -4,6 +4,8 @@ import 'package:musicapp/common/widgets/appbar/app_bar.dart';
 import 'package:musicapp/common/widgets/button/basic_app_button.dart';
 import 'package:musicapp/core/configs/assets/app_images.dart';
 import 'package:musicapp/core/configs/assets/app_vectors.dart';
+import 'package:musicapp/presentation/auth/pages/signin.dart';
+import 'package:musicapp/presentation/auth/pages/signup.dart';
 
 class SignupOrSignin extends StatelessWidget {
   const SignupOrSignin({super.key});
@@ -55,13 +57,31 @@ class SignupOrSignin extends StatelessWidget {
                         flex: 1,
                         child: BasicAppButton(
                           height: 72,
-                          onPressed: () {},
+                          onPressed: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (BuildContext context) {
+                                  return SignupPage();
+                                },
+                              ),
+                            );
+                          },
                           title: "Register",
                         ),
                       ),
                       SizedBox(width: 88),
                       TextButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (BuildContext context) {
+                                return SignInPage();
+                              },
+                            ),
+                          );
+                        },
                         child: Text(
                           "Sign in",
                           style: TextStyle(
