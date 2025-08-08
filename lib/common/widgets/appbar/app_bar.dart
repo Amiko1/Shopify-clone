@@ -2,13 +2,17 @@ import 'package:flutter/material.dart';
 import 'package:musicapp/common/helpers/is_dark_mode.dart';
 
 class BasicAppBar extends StatelessWidget implements PreferredSizeWidget {
-  const BasicAppBar({super.key});
+  final Widget? title;
+
+  const BasicAppBar({super.key, this.title});
 
   @override
   Widget build(BuildContext context) {
     return AppBar(
       backgroundColor: Colors.transparent,
       elevation: 0,
+      centerTitle: true,
+      title: title ?? Text(''),
       leading: IconButton(
         onPressed: () {
           Navigator.pop(context);
