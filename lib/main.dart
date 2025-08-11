@@ -7,6 +7,7 @@ import 'package:musicapp/core/configs/theme/app_theme.dart';
 import 'package:musicapp/core/bloc/theme/theme_cubit.dart';
 import 'package:musicapp/firebase_options.dart';
 import 'package:musicapp/presentation/splash/pages/splash.dart';
+import 'package:musicapp/service_locator.dart';
 import 'package:path_provider/path_provider.dart';
 
 Future<void> main() async {
@@ -18,6 +19,7 @@ Future<void> main() async {
             : HydratedStorageDirectory((await getTemporaryDirectory()).path),
   );
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  await initializeDependencies();
 
   runApp(MyApp());
 }
